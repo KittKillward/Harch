@@ -1,0 +1,11 @@
+﻿<ContentPage xmlns:local="clr-namespace:Harch"
+             xmlns:components="clr-namespace:Harch.Components"
+             x:Class="Harch.MainPage">
+
+    <BlazorWebView x:Name="blazorWebView" HostPage="wwwroot/index.html">
+        <BlazorWebView.RootComponents>
+            <RootComponent Selector="#app" ComponentType="{x:Type components:Routes}" />
+        </BlazorWebView.RootComponents>
+    </BlazorWebView>
+
+</ContentPage>
